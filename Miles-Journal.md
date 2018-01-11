@@ -1,3 +1,3 @@
-1/11/2018
-    Created Journal
+**1/11/2018**
+Created Journal
 
