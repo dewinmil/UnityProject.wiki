@@ -3,3 +3,9 @@ Created journal.
 
 
 ***
+
+### 1-14-2018 
+Working through this Unity tutorial:  https://www.youtube.com/watch?v=IlKaB1etrik&index=2&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6
+
+
+***
