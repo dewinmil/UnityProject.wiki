@@ -9,3 +9,8 @@ Working through this Unity tutorial:  https://www.youtube.com/watch?v=IlKaB1etri
 
 
 ***
+### 1-18-2018 
+Beginning work on creating hex board and non-diagonal movement
+
+
+***
