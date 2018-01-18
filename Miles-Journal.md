@@ -8,3 +8,9 @@ Created Journal
 
 Created selectable moveable object/character on a flat plane with a cursor sprite and third person camera.
 ***
+**1/18/2018**
+
+1.5 hours
+
+Created a very simple in game UI with an ability menu, end turn button and settings button
+***
