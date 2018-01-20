@@ -14,3 +14,9 @@ Created selectable moveable object/character on a flat plane with a cursor sprit
 
 Created a very simple in game UI with an ability menu, end turn button and settings button
 ***
+**1/19/2018**
+
+1.5 hours
+
+Crated variable health and action bars for characters that rotate with the screen
+***
