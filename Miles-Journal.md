@@ -20,7 +20,7 @@ Created a very simple in game UI with an ability menu, end turn button and setti
 
 Crated variable health and action bars for characters that rotate with the screen
 ***
-**1/20/2018***
+**1/20/2018**
 
 2.75 hours
 
