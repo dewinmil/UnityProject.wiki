@@ -6,4 +6,4 @@ Reading and watching various Unity tutorials to get used to the tools and featur
 
 ### 1/19/2018
 Working through a couple C# tutorials.
-Planning out changes to make to assigned issue
+Planning out changes to make to assigned issue (Using AP and end turn).
