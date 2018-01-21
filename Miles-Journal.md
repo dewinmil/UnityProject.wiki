@@ -25,4 +25,8 @@ Crated variable health and action bars for characters that rotate with the scree
 2.75 hours
 
 Made part of the UI character specific and created new spells that effect both health and AP. I also created a character specific event system to handle these abilities.
+
+.75 hours
+
+Fixed an issue where the spells effected the caster and not the selected target as well as an issue where upon casting spells the target would be selected and the castor deselected.
 ***
