@@ -15,3 +15,11 @@ Beginning work on creating hex board and non-diagonal movement, have board gener
 
 
 ***
+
+***
+### 1-21-2018 
+2 hours
+Merging my changes with Miles' into the merge branch
+
+
+***
