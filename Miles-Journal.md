@@ -20,3 +20,9 @@ Created a very simple in game UI with an ability menu, end turn button and setti
 
 Crated variable health and action bars for characters that rotate with the screen
 ***
+**1/20/2018***
+
+2.75 hours
+
+Made part of the UI character specific and created new spells that effect both health and AP. I also created a character specific event system to handle these abilities.
+***
