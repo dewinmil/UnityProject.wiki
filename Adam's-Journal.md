@@ -9,4 +9,4 @@ Working through a couple C# tutorials.
 Planning out changes to make to assigned issue (Using AP and end turn).
 
 ### 1/21/2018
-Met with group about feasibility and merging branches. Also worked out some problems in code.
+Meeting with group regarding feasibility and merging branches. Also worked out some problems in code.
