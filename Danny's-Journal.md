@@ -24,3 +24,12 @@ Merging my changes with Miles' into the merge branch
 
 
 ***
+
+***
+### 1-22-2018 
+3 hours
+
+Implemented version of Dijkstra's algorithm to do the pathing for our game units
+
+
+***
