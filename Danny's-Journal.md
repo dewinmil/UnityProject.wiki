@@ -33,3 +33,12 @@ Implemented version of Dijkstra's algorithm to do the pathing for our game units
 
 
 ***
+
+***
+### 1-23-2018 
+1.5 hours
+
+Unit1 will now move using the pathing algorithm implemented earlier
+
+
+***
