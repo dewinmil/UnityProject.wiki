@@ -32,3 +32,8 @@ Made part of the UI character specific and created new spells that effect both h
 
 Wasted a massive amount of time running down a rabbit hole involving quaternions only to realist the problem wasn't actually hard. Did change the UI a little bit, added sprites to show who you have selected, created the beginnings of a spell indicator, fixed issues where clicking to select powers (or anywhere else on the UI) would move your unit.
 ***
+**1/24/2018**
+5 hours
+
+Created a much better spell indicator, fixed a few problems with unit deselection while casting and then revamped the abilities script so that you can more easily make spells. I also added hotkeys into the game and made it so that re-selecting a spell would deselect it instead of doing nothing.
+***
