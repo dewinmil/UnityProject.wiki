@@ -28,7 +28,7 @@ Made part of the UI character specific and created new spells that effect both h
 ***
 **1/23/2018**
 
-5 hours
+6 hours
 
-Wasted a massive amount of time running down a rabbit hole involving quaternions. Did change the UI a little bit and add sprites to show who you have selected
+Wasted a massive amount of time running down a rabbit hole involving quaternions only to realist the problem wasn't actually hard. Did change the UI a little bit, added sprites to show who you have selected, created the beginnings of a spell indicator, fixed issues where clicking to select powers (or anywhere else on the UI) would move your unit.
 ***
