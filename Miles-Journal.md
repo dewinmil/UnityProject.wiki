@@ -38,3 +38,9 @@ Wasted a massive amount of time running down a rabbit hole involving quaternions
 
 Created a much better spell indicator, fixed a few problems with unit deselection while casting and then revamped the abilities script so that you can more easily make spells. I also added hotkeys into the game and made it so that re-selecting a spell would deselect it instead of doing nothing.
 ***
+**1/24/2018**
+
+1 hour
+
+Worked on slide show presentation for the feasibility study.
+***
