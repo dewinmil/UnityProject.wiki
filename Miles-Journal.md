@@ -44,3 +44,9 @@ Created a much better spell indicator, fixed a few problems with unit deselectio
 
 Worked on slide show presentation for the feasibility study.
 ***
+**1/30/2018**
+
+3 hours
+
+Made it so that you can move units other than unit1 / associated the selected unit with the board. Also spent a bit of time making some spell prefabs which required me to download and learn a bit about Krita.
+***
