@@ -50,3 +50,9 @@ Worked on slide show presentation for the feasibility study.
 
 Made it so that you can move units other than unit1 / associated the selected unit with the board. Also spent a bit of time making some spell prefabs which required me to download and learn a bit about Krita.
 ***
+**1/30/2018**
+
+2 hours
+
+worked on spell animation.
+***
