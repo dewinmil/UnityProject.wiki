@@ -42,3 +42,21 @@ Unit1 will now move using the pathing algorithm implemented earlier
 
 
 ***
+
+***
+### 1-29-2018 
+3 hours
+
+Implementing hex tiles and updated movement pattern
+
+
+***
+
+***
+### 2-1-2018 
+1.0
+
+Fixed bug with hex tiles not showing up, began making alterations to movement to make it more reliable. Also highlight tiles in units path.
+
+
+***
