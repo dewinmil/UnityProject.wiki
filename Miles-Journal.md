@@ -56,3 +56,10 @@ Made it so that you can move units other than unit1 / associated the selected un
 
 worked on spell animation.
 ***
+***
+**2/2/2018**
+
+1.5 hours
+
+Watched tutorials & worked on spell animation.
+***
