@@ -56,10 +56,15 @@ Made it so that you can move units other than unit1 / associated the selected un
 
 worked on spell animation.
 ***
-***
 **2/2/2018**
 
 1.5 hours
 
 Watched tutorials & worked on spell animation.
+***
+**2/2/2018**
+
+2.5 hours
+
+Worked on spell animations and imported part of a particle ribbon library to be used in spell effects.
 ***
