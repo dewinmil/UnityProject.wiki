@@ -62,7 +62,7 @@ worked on spell animation.
 
 Watched tutorials & worked on spell animation.
 ***
-**2/2/2018**
+**2/5/2018**
 
 2.5 hours
 
