@@ -68,3 +68,7 @@ Watched tutorials & worked on spell animation.
 
 Worked on spell animations and imported part of a particle ribbon library to be used in spell effects. Fixed issues with spell rotation at run-time and can now create non-moving spell animations at when casting (just render to screen, they are not triggers, they don't move, they just render at this time)
 ***
+**Total Time Spent**
+
+33.5 hours
+***
