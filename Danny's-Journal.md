@@ -6,7 +6,7 @@ Created journal.
 
 ### 1-14-2018 
 Working through this Unity tutorial:  https://www.youtube.com/watch?v=IlKaB1etrik&index=2&list=PLPV2KyIb3jR5QFsefuO2RlAgWEz6EvVi6
-
+2 hours
 
 ***
 ### 1-18-2018 
@@ -57,6 +57,12 @@ Implementing hex tiles and updated movement pattern
 1.0
 
 Fixed bug with hex tiles not showing up, began making alterations to movement to make it more reliable. Also highlight tiles in units path.
+
+
+***
+***
+### Total Time Spent 
+14 hours
 
 
 ***
