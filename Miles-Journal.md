@@ -64,7 +64,7 @@ Watched tutorials & worked on spell animation.
 ***
 **2/5/2018**
 
-2.5 hours
+3.5 hours
 
-Worked on spell animations and imported part of a particle ribbon library to be used in spell effects.
+Worked on spell animations and imported part of a particle ribbon library to be used in spell effects. Fixed issues with spell rotation at run-time and can now create non-moving spell animations at when casting (just render to screen, they are not triggers, they don't move, they just render at this time)
 ***
