@@ -38,9 +38,9 @@ Turn ending and action points.
 Turn ending and action points.
 ***
 ### 2/7/2018
-2 hours.
+3 hours.
 
-
+Turn ending and action points
 ***
 ***
-## Running Total: 15.5 hours.
+## Running Total: 16.5 hours.
