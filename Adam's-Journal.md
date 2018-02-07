@@ -2,13 +2,45 @@
 Created Journal.
 ***
 ### 1/15/2018
+2 hours.
+
 Reading and watching various Unity tutorials to get used to the tools and features.
 ***
 ### 1/19/2018
+1.5 hours.
+
 Working through a couple C# tutorials.
 Planning out changes to make to assigned issue (Using AP and end turn).
 ***
 ### 1/21/2018
+1.5 hours
+
 Meeting with group regarding feasibility and merging branches. Also worked out some problems in code.
 ***
 ### 1/25/2018
+3 hours.
+
+Worked on ability casting and using action points.
+***
+### 1/29/2018
+1.5 hours.
+
+Finished up feasibility study and presentation during meeting with group.
+***
+### 2/1/2018
+2 hours.
+
+Turn ending and action points.
+***
+### 2/4/2018
+2 hours.
+
+Turn ending and action points.
+***
+### 2/7/2018
+2 hours.
+
+
+***
+***
+## Running Total: 15.5 hours.
