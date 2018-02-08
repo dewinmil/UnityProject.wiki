@@ -70,11 +70,11 @@ Worked on spell animations and imported part of a particle ribbon library to be 
 ***
 **2/7/2018**
 
-4 hours
+5.5 hours
 
-Made it so that spell animations appear over or move towards and explode upon their intended target. Wasted a lot of time on a few small errors, should not have taken me this long.
+Made it so that spell animations appear over or move towards and explode upon their intended target. Also made it so that damage / healing is applied as the target is hit by the spell effect rather than as it is selected.
 ***
 **Total Time Spent**
 
-37.5 hours
+39 hours
 ***
