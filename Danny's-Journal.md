@@ -61,8 +61,16 @@ Fixed bug with hex tiles not showing up, began making alterations to movement to
 
 ***
 ***
+### 2-9-2018 
+1.5
+
+Added better navmesh for hex tiles
+
+
+***
+***
 ### Total Time Spent 
-14 hours
+15.5 hours
 
 
 ***
