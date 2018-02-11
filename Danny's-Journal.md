@@ -69,8 +69,16 @@ Added better navmesh for hex tiles
 
 ***
 ***
+### 2-11-2018 
+3.5
+
+Movement on hex tiles has been greatly improved and made more accurate. Fixing other minor bugs and improving quality of movement. 
+
+
+***
+***
 ### Total Time Spent 
-15.5 hours
+19 hours
 
 
 ***
