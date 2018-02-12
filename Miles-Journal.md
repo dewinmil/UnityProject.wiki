@@ -74,7 +74,13 @@ Worked on spell animations and imported part of a particle ribbon library to be 
 
 Made it so that spell animations appear over or move towards and explode upon their intended target. Also made it so that damage / healing is applied as the target is hit by the spell effect rather than as it is selected.
 ***
+**2/12/2018**
+
+1 hour
+
+Commented the majority of my code to make it more understandable to my group and I fixed an issue where upon casting an ability on a target, that the target would be associated with the tile-map and prevent the castor from being able to move.
+***
 **Total Time Spent**
 
-39 hours
+40 hours
 ***
