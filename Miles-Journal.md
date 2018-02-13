@@ -80,7 +80,13 @@ Made it so that spell animations appear over or move towards and explode upon th
 
 Commented the majority of my code to make it more understandable to my group and I fixed an issue where upon casting an ability on a target, that the target would be associated with the tile-map and prevent the castor from being able to move.
 ***
+**2/13/2018**
+
+2.5 hour
+
+Added spell animations, fixed a few minor issues with spell placement and added in spell tooltips.
+***
 **Total Time Spent**
 
-40 hours
+42.5 hours
 ***
