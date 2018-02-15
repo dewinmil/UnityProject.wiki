@@ -86,7 +86,7 @@ Commented the majority of my code to make it more understandable to my group and
 
 Added spell animations, fixed a few minor issues with spell placement and added in spell tooltips.
 ***
-**2/13/2018**
+**2/15/2018**
 
 1.5 hour
 
