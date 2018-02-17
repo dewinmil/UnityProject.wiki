@@ -15,3 +15,17 @@ Integrated animations into the game. Also made character models to respond to mo
 3 hours
 
 Worked on changing the way animations work with the new scripts that were introduced.
+
+## 1/15/2018
+2 hours
+
+Worked with the new map.
+
+## 1/16/2018
+3 hours
+
+Created a new character prefab for animation testing purposes.
+
+
+
+# Total: 16.5 hours
