@@ -26,6 +26,11 @@ Worked with the new map.
 
 Created a new character prefab for animation testing purposes.
 
+## 1/17/2018
+5 hours
+
+Added character animations for all spells and for when taking damage.
 
 
-# Total: 16.5 hours
+
+# Total: 21.5 hours
