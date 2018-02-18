@@ -40,12 +40,27 @@ Turn ending and action points.
 ### 2/7/2018
 3 hours.
 
-Turn ending and action points
+Turn ending and action points.
 ***
 ### 2/8/2018
 2 hours.
 
-Turn ending and action points
+Turn ending and action points.
+***
+### 2/11/2018
+2 hours.
+
+Turn ending and action points.
+***
+### 2/15/2018
+2 hours.
+
+Turn ending and Game Master.
+***
+### 2/18/2018
+1.5 hours.
+
+Met with group for sprint 1 presentation. Merge all code together to create a working copy.
 ***
 ***
-## Running Total: 18.5 hours.
+## Running Total: 24 hours.
