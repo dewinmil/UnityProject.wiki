@@ -77,8 +77,16 @@ Movement on hex tiles has been greatly improved and made more accurate. Fixing o
 
 ***
 ***
+### 2-18-2018 
+5
+
+Made multiple unit movement better, tile highlighting better, small bug fixes. Worked on presentation with group over Discord.
+
+
+***
+***
 ### Total Time Spent 
-19 hours
+24 hours
 
 
 ***
