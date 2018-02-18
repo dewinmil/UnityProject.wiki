@@ -92,7 +92,13 @@ Added spell animations, fixed a few minor issues with spell placement and added 
 
 Searched for and imported more spells and edited them to be usable with our ability manager.
 ***
+**2/17/2018**
+
+3 hour
+
+Added sound effects to all spells and edited the sound manager to play them as appropriate (wasted a lot of time trying to get the sounds to fade off after hitting the target) also made it so that a dead character cannot cast and got rid of a lot of unnecessary files. Pulled changes from merge branch.
+***
 **Total Time Spent**
 
-44 hours
+47 hours
 ***
