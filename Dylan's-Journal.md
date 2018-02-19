@@ -31,6 +31,9 @@ Created a new character prefab for animation testing purposes.
 
 Added character animations for all spells and for when taking damage.
 
+## 1/18/2018
+6 hours
 
+Finished final touches for Sprint 1. Worked on Sprint 1 report and presentation.
 
-# Total: 21.5 hours
+# Total: 27.5 hours
