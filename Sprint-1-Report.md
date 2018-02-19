@@ -67,7 +67,7 @@ We want this to have an option to play multiplayer where you can face another hu
 
 ## Burndown Report
 
-![](https://imgur.com/G0Y6Zrk)
+![Burndown Report](https://i.imgur.com/G0Y6Zrk.png)
 
 Our burndown report is misleading because we had all of our completed tasks in the ‘Done’ pipeline rather than the ‘Closed’ one. This makes it look like we finished all of our issues the night before, however in reality we had most of this all completed the week before sprint 1 concluded. 
 
@@ -76,5 +76,5 @@ Our burndown report is misleading because we had all of our completed tasks in t
 We seem to be for the most part on track, there were a few things we didn’t quite get done in sprint1 but those will most likely get flushed out as we implement multiplayer in sprint 2. With sprint 3 being dedicated to polishing the game we feel confident we can get it done.
 
 
-
+## Google Doc
 https://docs.google.com/document/d/1nW1I7B33dER4p8_kIebc3-QMnIPR1u4mimKFqxVTH80/edit
