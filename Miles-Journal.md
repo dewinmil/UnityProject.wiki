@@ -98,7 +98,13 @@ Searched for and imported more spells and edited them to be usable with our abil
 
 Added sound effects to all spells and edited the sound manager to play them as appropriate (wasted a lot of time trying to get the sounds to fade off after hitting the target) also made it so that a dead character cannot cast and got rid of a lot of unnecessary files. Pulled changes from merge branch.
 ***
+**2/18/2018**
+
+5.5 hour
+
+Worked on the slide show presentation and the sprint 1 doc. Spent a large amount of time merging everybody's work into a single working branch and made edits to their work to make it run better. Also moved Marks menu's into the game itself and switched the characters over to Dylan's animated rigs.
+***
 **Total Time Spent**
 
-47 hours
+52.5 hours
 ***
