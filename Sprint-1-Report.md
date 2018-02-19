@@ -67,6 +67,7 @@ We want this to have an option to play multiplayer where you can face another hu
 
 ## Burndown Report
 
+![](https://imgur.com/G0Y6Zrk)
 
 Our burndown report is misleading because we had all of our completed tasks in the ‘Done’ pipeline rather than the ‘Closed’ one. This makes it look like we finished all of our issues the night before, however in reality we had most of this all completed the week before sprint 1 concluded. 
 
