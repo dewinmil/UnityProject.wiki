@@ -85,8 +85,16 @@ Made multiple unit movement better, tile highlighting better, small bug fixes. W
 
 ***
 ***
+### 2-21-2018 
+2
+
+Smoothed out moving units across board
+
+
+***
+***
 ### Total Time Spent 
-24 hours
+26 hours
 
 
 ***
