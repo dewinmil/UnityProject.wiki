@@ -82,13 +82,13 @@ Commented the majority of my code to make it more understandable to my group and
 ***
 **2/13/2018**
 
-2.5 hour
+2.5 hours
 
 Added spell animations, fixed a few minor issues with spell placement and added in spell tooltips.
 ***
 **2/15/2018**
 
-1.5 hour
+1.5 hours
 
 Searched for and imported more spells and edited them to be usable with our ability manager.
 ***
@@ -104,7 +104,13 @@ Added sound effects to all spells and edited the sound manager to play them as a
 
 Worked on the slide show presentation and the sprint 1 doc. Spent a large amount of time merging everybody's work into a single working branch and made edits to their work to make it run better. Also moved Marks menu's into the game itself and switched the characters over to Dylan's animated rigs.
 ***
+**2/22/2018**
+
+7 hours
+
+Implemented multiplayer, majority of time spent trying to get spells to work in multiplayer space.
+***
 **Total Time Spent**
 
-52.5 hours
+59.5 hours
 ***
