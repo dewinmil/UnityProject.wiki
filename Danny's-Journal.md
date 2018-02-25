@@ -93,6 +93,14 @@ Smoothed out moving units across board
 
 ***
 ***
+### 2-25-2018 
+0.5
+
+Units now walk around each other and cannot stack 
+
+
+***
+***
 ### Total Time Spent 
 26 hours
 
