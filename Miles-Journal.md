@@ -110,7 +110,19 @@ Worked on the slide show presentation and the sprint 1 doc. Spent a large amount
 
 Implemented multiplayer, majority of time spent trying to get spells to work in multiplayer space.
 ***
+**2/23/2018**
+
+1 hour
+
+Worked on syncing spells
+***
+**2/26/2018**
+
+1.5 hours
+
+Worked on syncing spells
+***
 **Total Time Spent**
 
-59.5 hours
+62 hours
 ***
