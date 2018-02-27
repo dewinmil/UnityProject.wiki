@@ -118,11 +118,11 @@ Worked on syncing spells
 ***
 **2/26/2018**
 
-1.5 hours
+4 hours
 
 Worked on syncing spells
 ***
 **Total Time Spent**
 
-62 hours
+64.5 hours
 ***
