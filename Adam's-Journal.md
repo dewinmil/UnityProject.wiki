@@ -62,5 +62,10 @@ Turn ending and Game Master.
 
 Met with group for sprint 1 presentation. Merge all code together to create a working copy.
 ***
+### 2/27/2018
+2 hours.
+
+Worked on applying turn ending logic.
 ***
-## Running Total: 24 hours.
+***
+## Running Total: 26 hours.
