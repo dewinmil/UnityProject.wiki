@@ -101,8 +101,17 @@ Units now walk around each other and cannot stack
 
 ***
 ***
+### 2-28-2018 
+4
+
+Added multiple units to board for each team, units can be moved independently of one another
+Learned a bit about networking to address multiplayer issues. 
+
+
+***
+***
 ### Total Time Spent 
-26 hours
+30 hours
 
 
 ***
