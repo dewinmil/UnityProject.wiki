@@ -122,7 +122,14 @@ Worked on syncing spells
 
 Worked on syncing spells
 ***
+***
+**3/5/2018**
+
+2 hours
+
+Now all spell animations show up on both the client and server. Still need client damage to show up on server.
+***
 **Total Time Spent**
 
-64.5 hours
+66.5 hours
 ***
