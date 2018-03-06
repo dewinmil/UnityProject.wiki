@@ -125,11 +125,11 @@ Worked on syncing spells
 ***
 **3/5/2018**
 
-2 hours
+6 hours
 
-Now all spell animations show up on both the client and server. Still need client damage to show up on server.
+Now all spell animations show up on both the client and server. Still need client damage to show up on server. Also tried merging with Danny's Game Master object without any real success.
 ***
 **Total Time Spent**
 
-66.5 hours
+70.5 hours
 ***
