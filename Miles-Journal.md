@@ -122,14 +122,19 @@ Worked on syncing spells
 
 Worked on syncing spells
 ***
-***
 **3/5/2018**
 
 6 hours
 
 Now all spell animations show up on both the client and server. Still need client damage to show up on server. Also tried merging with Danny's Game Master object without any real success.
 ***
+**3/5/2018**
+
+3 hours
+
+Both players now spawn 5 characters in a line and I changed the radius in which units are selected.
+***
 **Total Time Spent**
 
-70.5 hours
+73.5 hours
 ***
