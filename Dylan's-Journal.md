@@ -41,4 +41,9 @@ Finished final touches for Sprint 1. Worked on Sprint 1 report and presentation.
 
 Added new characters. Characters now turn towards target when attacking.
 
-# Total: 33 hours
+## 3/7/2018
+5 hours
+
+Added death animation and created new terrain textures that's opacity changes when a character is selected.
+
+# Total: 38 hours
