@@ -110,8 +110,16 @@ Learned a bit about networking to address multiplayer issues.
 
 ***
 ***
+### 3-11-2018 
+4
+
+Refactoring spawn code, working on highlighting tiles in units area when movement is selected
+
+
+***
+***
 ### Total Time Spent 
-30 hours
+34 hours
 
 
 ***
