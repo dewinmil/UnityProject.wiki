@@ -117,9 +117,17 @@ Refactoring spawn code, working on highlighting tiles in units area when movemen
 
 
 ***
+
+***
+### 3-12-2018 
+3
+
+More work on highlighting tiles when unit is selected
+
+***
 ***
 ### Total Time Spent 
-34 hours
+37 hours
 
 
 ***
