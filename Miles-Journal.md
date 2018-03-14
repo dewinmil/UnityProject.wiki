@@ -134,7 +134,13 @@ Now all spell animations show up on both the client and server. Still need clien
 
 Both players now spawn 5 characters in a line and I changed the radius in which units are selected.
 ***
+**3/14/2018**
+
+3.5 hours
+
+Cleaned up a lot of small errors / spells no longer move if the character does, damage applies correctly again, teams now have different colored rings to differentiate them and I added functionality to the end turn button.
+***
 **Total Time Spent**
 
-73.5 hours
+77 hours
 ***
