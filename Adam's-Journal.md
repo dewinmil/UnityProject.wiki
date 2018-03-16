@@ -67,5 +67,20 @@ Met with group for sprint 1 presentation. Merge all code together to create a wo
 
 Worked on applying turn ending logic.
 ***
+### 3/11/2018
+1 hour.
+
+Watched video on network connection in Unity and other minor changes.
 ***
-## Running Total: 26 hours.
+### 3/12/2018
+2 hours.
+
+Creating AI for offline play.
+***
+### 3/13/2018
+3 hours.
+
+Worked on turn changing and AI.
+***
+***
+## Running Total: 32 hours.
