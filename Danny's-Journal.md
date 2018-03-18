@@ -132,9 +132,21 @@ More work on highlighting tiles when unit is selected
 Multiplayer bugs
 
 ***
+### 3-15-2018 
+3
+
+Map synchronization across clients
+
+***
+### 3-16-2018 
+4
+
+Map synchronization across clients
+
+***
 ***
 ### Total Time Spent 
-40 hours
+47 hours
 
 
 ***
