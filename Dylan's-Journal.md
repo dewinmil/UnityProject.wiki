@@ -46,4 +46,19 @@ Added new characters. Characters now turn towards target when attacking.
 
 Added death animation and created new terrain textures that's opacity changes when a character is selected.
 
-# Total: 38 hours
+## 3/15/2018
+3 hours
+
+Syncing changes with network stuff.
+
+## 3/16/2018
+3 hours
+
+Fixing various animation and terrain bugs.
+
+## 3/18/2018
+4 hours
+
+Changing some animations to work smoother and merging with new map and network code.
+
+# Total: 48 hours
