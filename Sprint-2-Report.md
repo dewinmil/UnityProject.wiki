@@ -1,4 +1,5 @@
 To see the report with all the correct formatting and images, see this link: https://docs.google.com/document/d/1TZpRZbrXwNNYflFLyIl8L8xjfErncYpTiBCsJoz1skQ/edit?usp=sharing
+
 Sprint 2 Report
 
 Introduction
