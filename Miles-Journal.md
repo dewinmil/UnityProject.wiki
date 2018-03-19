@@ -140,7 +140,20 @@ Both players now spawn 5 characters in a line and I changed the radius in which 
 
 Cleaned up a lot of small errors / spells no longer move if the character does, damage applies correctly again, teams now have different colored rings to differentiate them and I added functionality to the end turn button.
 ***
+**3/17/2018**
+
+3 hours
+
+Finally synced up the end turn button so that if it is clicked on the client, that is reflected on the server.
+***
+***
+**3/18/2018**
+
+1 hours
+
+discord with group, created slideshow, added sound to end turn button
+***
 **Total Time Spent**
 
-77 hours
+81 hours
 ***
