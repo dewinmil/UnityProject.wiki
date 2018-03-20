@@ -62,10 +62,13 @@ We have the models and animations set up for all the class archetypes that we wo
 Currently, you cannot win the game. The framework for everything we would want to do is more or less implemented now, so making the game playable and winnable will be out number one task. 
 
 ### Improve UI
-The UI needs to display more things such as who’s turn it is.
+The UI needs to display more things such as whose turn it is and the AP cost of the selected ability or movement.
 
 ### Melee Combat
 We would like the ability to fight others at close range, currently we only have ranged based spells
+
+### Implement AI
+We hope to implement an offline mode where the user will play against a bot.
 
 ## Burndown Report
 
