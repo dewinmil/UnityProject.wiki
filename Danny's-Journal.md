@@ -145,6 +145,13 @@ Map synchronization across clients
 
 ***
 ***
+### 3-26-2018 
+2
+
+Making map highlighting dynamic and accurate rather than hardcoded 
+
+***
+***
 ### Total Time Spent 
 47 hours
 
