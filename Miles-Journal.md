@@ -153,15 +153,20 @@ Finally synced up the end turn button so that if it is clicked on the client, th
 
 discord with group, created slideshow, added sound to end turn button
 ***
-***
 **3/28/2018**
 
 2 hours
 
 Worked on making a leader object with end turn condition
 ***
+**3/30/2018**
+
+1 hour
+
+Now must connect to game before being allowed to press play button / created a leader object but it has issues spawning.
+***
 
 **Total Time Spent**
 
-83 hours
+84 hours
 ***
