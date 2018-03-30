@@ -153,7 +153,15 @@ Finally synced up the end turn button so that if it is clicked on the client, th
 
 discord with group, created slideshow, added sound to end turn button
 ***
+***
+**3/28/2018**
+
+2 hours
+
+Worked on making a leader object with end turn condition
+***
+
 **Total Time Spent**
 
-81 hours
+83 hours
 ***
