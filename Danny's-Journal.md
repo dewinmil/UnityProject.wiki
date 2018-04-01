@@ -159,6 +159,13 @@ Cont: Making map highlighting dynamic and accurate rather than hardcoded
 
 ***
 ***
+### 3-28-2018 
+4
+
+Cont: Making map highlighting dynamic and accurate rather than hardcoded. Had to scrap new way of doing it because it did not work in all scenarios.  
+
+***
+***
 ### Total Time Spent 
 50 hours
 
