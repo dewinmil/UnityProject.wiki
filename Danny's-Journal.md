@@ -166,8 +166,15 @@ Cont: Making map highlighting dynamic and accurate rather than hardcoded. Had to
 
 ***
 ***
+### 3-28-2018 
+2.5
+
+Cont: Making map highlighting dynamic and accurate rather than hardcoded. Finished work today.  
+
+***
+***
 ### Total Time Spent 
-54 hours
+56.5 hours
 
 
 ***
