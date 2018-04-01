@@ -167,7 +167,7 @@ Cont: Making map highlighting dynamic and accurate rather than hardcoded. Had to
 ***
 ***
 ### Total Time Spent 
-50 hours
+54 hours
 
 
 ***
