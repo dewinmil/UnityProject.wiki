@@ -165,8 +165,15 @@ Worked on making a leader object with end turn condition
 
 Now must connect to game before being allowed to press play button / created a leader object but it has issues spawning.
 ***
+**4/2/2018**
+
+3 hours
+
+End turn button can only be pressed on your turn and it's sound is now synced. Now spawn 5 unique skinned units for client and server & changed spell animations for the leader objects.
+***
+
 
 **Total Time Spent**
 
-84 hours
+87 hours
 ***
