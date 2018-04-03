@@ -82,5 +82,15 @@ Creating AI for offline play.
 
 Worked on turn changing and AI.
 ***
+### 4/2/2018
+3 hours.
+
+Changing camera angle for different players.
 ***
-## Running Total: 32 hours.
+### 4/3/2018
+2 hours.
+
+Changing camera angle and camera controls.
+***
+***
+## Running Total: 37 hours.
