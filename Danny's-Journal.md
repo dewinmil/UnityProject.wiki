@@ -173,6 +173,13 @@ Cont: Making map highlighting dynamic and accurate rather than hardcoded. Finish
 
 ***
 ***
+### 4-3-2018 
+1
+
+Limiting moves a unit can make per turn, subtracting AP after moving.  
+
+***
+***
 ### Total Time Spent 
 56.5 hours
 
