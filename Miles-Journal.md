@@ -171,9 +171,15 @@ Now must connect to game before being allowed to press play button / created a l
 
 End turn button can only be pressed on your turn and it's sound is now synced. Now spawn 5 unique skinned units for client and server & changed spell animations for the leader objects.
 ***
+**4/2/2018**
+
+2.5 hours
+
+You can now safely disconnect from the game and it simply reloads the menu and allows you to begin another. This also applies for the win or lose game condition. Also took a bit of time to merge changes / fix conflicts with merge branch.
+***
 
 
 **Total Time Spent**
 
-87 hours
+89.5 hours
 ***
