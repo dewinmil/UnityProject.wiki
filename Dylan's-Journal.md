@@ -61,4 +61,20 @@ Fixing various animation and terrain bugs.
 
 Changing some animations to work smoother and merging with new map and network code.
 
-# Total: 48 hours
+## 3/25/2018
+2 hours
+
+Death animation overrides getting hit. Character looks at character targeting them.
+
+## 3/27/2018
+2 hours
+
+Melee animation is ready for implementation and different color characters for different teams.
+
+## 4/2/2018
+
+3 hours
+
+Team merging and testing new things together.
+
+# Total: 55 hours
