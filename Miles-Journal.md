@@ -177,9 +177,15 @@ End turn button can only be pressed on your turn and it's sound is now synced. N
 
 You can now safely disconnect from the game and it simply reloads the menu and allows you to begin another. This also applies for the win or lose game condition. Also took a bit of time to merge changes / fix conflicts with merge branch.
 ***
+**4/5/2018**
+
+1 hour
+
+Helped Danny to sync the number of tiles you are allowed to move from client to server.
+***
 
 
 **Total Time Spent**
 
-89.5 hours
+90.5 hours
 ***
