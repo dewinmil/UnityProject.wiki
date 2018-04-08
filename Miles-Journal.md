@@ -183,9 +183,15 @@ You can now safely disconnect from the game and it simply reloads the menu and a
 
 Helped Danny to sync the number of tiles you are allowed to move from client to server.
 ***
+**4/8/2018**
+
+5 hours
+
+Made large changes to spell scripts, can now more easily add and cast new spells and the ground highlights to show the rang of your spell. Also overhauled the spell range system such that it now makes sense - 1 unit of distance for one tile. Moved the canCast function to the abilities script and allowed for spells to impact on objects labeled "Terrain" though I still need to call the onHitAnimation.
+***
 
 
 **Total Time Spent**
 
-90.5 hours
+95.5 hours
 ***
