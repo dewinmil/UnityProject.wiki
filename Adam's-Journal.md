@@ -92,5 +92,13 @@ Changing camera angle for different players.
 
 Changing camera angle and camera controls.
 ***
+### 4/7/2018
+5 hours.
+
+Menu sliders for sound.
+***
+### 4/8/2018
+
+***
 ***
 ## Running Total: 37 hours.
