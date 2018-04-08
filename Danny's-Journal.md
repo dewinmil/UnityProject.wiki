@@ -180,8 +180,22 @@ Limiting moves a unit can make per turn, subtracting AP after moving.
 
 ***
 ***
+### 4-6-2018 
+3
+
+Working on team poster
+
+***
+***
+### 4-8-2018 
+4
+
+Working on team poster, better unit spawning
+
+***
+***
 ### Total Time Spent 
-56.5 hours
+63.5 hours
 
 
 ***
