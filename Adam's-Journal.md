@@ -98,7 +98,9 @@ Changing camera angle and camera controls.
 Menu sliders for sound.
 ***
 ### 4/8/2018
+3+ hours.
 
+Menu sliders and ...
 ***
 ***
 ## Running Total: 42 hours.
