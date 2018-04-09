@@ -77,4 +77,16 @@ Melee animation is ready for implementation and different color characters for d
 
 Team merging and testing new things together.
 
-# Total: 55 hours
+## 4/6/2018
+
+3 hours
+
+Environment creation
+
+## 4/8/2018
+
+5 hours
+
+More environment creation and compatibility with merging.
+
+# Total: 63 hours
