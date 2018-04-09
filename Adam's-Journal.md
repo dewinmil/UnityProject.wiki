@@ -98,9 +98,9 @@ Changing camera angle and camera controls.
 Menu sliders for sound.
 ***
 ### 4/8/2018
-3+ hours.
+6 hours.
 
-Menu sliders and ...
+Menu sliders and different camera positioning for server/client
 ***
 ***
-## Running Total: 42 hours.
+## Running Total: 48 hours.
