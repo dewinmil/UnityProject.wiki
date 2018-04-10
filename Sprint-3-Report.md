@@ -1,3 +1,5 @@
+To see the report with all of the correct formatting and editing, click on this link:
+
 # Sprint 3 Report
 
 ## Introduction
