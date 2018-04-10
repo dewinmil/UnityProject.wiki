@@ -108,4 +108,4 @@ Menu sliders and different camera positioning for server/client.
 Finalized camera positioning. Disabling character UI when menu is active.
 ***
 ***
-## Running Total: 48 hours.
+## Running Total: 52 hours.
