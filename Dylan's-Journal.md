@@ -89,4 +89,10 @@ Environment creation
 
 More environment creation and compatibility with merging.
 
-# Total: 63 hours
+## 4/9/2018
+
+5 hours
+
+Finished up the environment and worked on Sprint 3 report and presentation.
+
+# Total: 68 hours
