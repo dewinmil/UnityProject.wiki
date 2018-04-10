@@ -194,8 +194,18 @@ Working on team poster, better unit spawning
 
 ***
 ***
+### 4-10-2018 
+1.5
+
+Fixed: Colliders on tiles to match actual shape of tile
+Fixed: Bug where tiles would not unhighlight after deselecting the unit or ending the turn
+Fixed: Bug where a tile would be permanantly unusable when clicking through a UI element over a tile
+Added: Can now specify the AP cost to move a unit one tile on the Unit script
+
+***
+***
 ### Total Time Spent 
-63.5 hours
+65 hours
 
 
 ***
