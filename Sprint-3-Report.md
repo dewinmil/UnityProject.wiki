@@ -57,7 +57,7 @@ The main camera was not able to tell which player was the server and which the c
 
 ## Burndown Report
 
-
+![burndown](https://i.imgur.com/YjFvv0O.png)
 
 
 ## Conclusion
