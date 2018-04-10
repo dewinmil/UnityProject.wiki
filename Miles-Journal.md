@@ -189,9 +189,15 @@ Helped Danny to sync the number of tiles you are allowed to move from client to 
 
 Made large changes to spell scripts, can now more easily add and cast new spells and the ground highlights to show the rang of your spell. Also overhauled the spell range system such that it now makes sense - 1 unit of distance for one tile. Moved the canCast function to the abilities script and allowed for spells to impact on objects labeled "Terrain" though I still need to call the onHitAnimation.
 ***
+**4/8/2018**
+
+4.5 hours
+
+Added melee attacks to the knight, spear-men and warrior classes. Got on discord with Adam and helped him with a couple of small errors with stuff utilizing my code. Worked on the sprint 3 report and slideshow.
+***
 
 
 **Total Time Spent**
 
-95.5 hours
+100 hours
 ***
