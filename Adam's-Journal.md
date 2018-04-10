@@ -100,7 +100,12 @@ Menu sliders for sound.
 ### 4/8/2018
 6 hours.
 
-Menu sliders and different camera positioning for server/client
+Menu sliders and different camera positioning for server/client.
+***
+### 4/9/2018
+4 hours.
+
+Finalized camera positioning. Disabling character UI when menu is active.
 ***
 ***
 ## Running Total: 48 hours.
