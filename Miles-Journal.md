@@ -201,9 +201,15 @@ Added melee attacks to the knight, spear-men and warrior classes. Got on discord
 
 Added in UI sound, edited melee sound animation and rebuilt code lost from merge the previous night. Also completely overhauled the environment.
 ***
+**4/11/2018**
+
+9 hours
+
+Synced animations between client and server, created new spells for all melee classes / made them all unique. Edited spell scripts and spell animations, balanced game and worked through network issues with Danny.
+***
 
 
 **Total Time Spent**
 
-104.5 hours
+113.5 hours
 ***
