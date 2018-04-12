@@ -95,4 +95,10 @@ More environment creation and compatibility with merging.
 
 Finished up the environment and worked on Sprint 3 report and presentation.
 
-# Total: 68 hours
+## 4/12/2018
+
+3 hours
+
+Changed environment tiles and bug fixing.
+
+# Total: 71 hours
