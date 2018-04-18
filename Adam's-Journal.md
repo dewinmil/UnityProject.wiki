@@ -113,9 +113,9 @@ Finalized camera positioning. Disabling character UI when menu is active.
 Brightness slider and play testing.
 ***
 ### 4/18/2018
-3 hours.
+5 hours.
 
 Tooltips and prefabs for warrior and spearman. Also some playtesting.
 ***
 ***
-## Running Total: 58 hours.
+## Running Total: 60 hours.
