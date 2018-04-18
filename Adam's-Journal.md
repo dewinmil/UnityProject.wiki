@@ -107,5 +107,15 @@ Menu sliders and different camera positioning for server/client.
 
 Finalized camera positioning. Disabling character UI when menu is active.
 ***
+### 4/16/2018
+3 hours.
+
+Brightness slider and play testing.
 ***
-## Running Total: 52 hours.
+### 4/18/2018
+3 hours.
+
+Tooltips and prefabs for warrior and spearman. Also some playtesting.
+***
+***
+## Running Total: 58 hours.
