@@ -207,9 +207,15 @@ Added in UI sound, edited melee sound animation and rebuilt code lost from merge
 
 Synced animations between client and server, created new spells for all melee classes / made them all unique. Edited spell scripts and spell animations, balanced game and worked through network issues with Danny.
 ***
+**4/16/2018**
+
+3 hours
+
+bug fixes
+***
 
 
 **Total Time Spent**
 
-113.5 hours
+116.5 hours
 ***
