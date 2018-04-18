@@ -213,9 +213,15 @@ Synced animations between client and server, created new spells for all melee cl
 
 bug fixes
 ***
+**4/16/2018**
+
+4.5 hours
+
+Changed tool-tips and icons with Danny and Adam, then I did a lot of play-testing and debugging with Danny.
+***
 
 
 **Total Time Spent**
 
-116.5 hours
+121 hours
 ***
