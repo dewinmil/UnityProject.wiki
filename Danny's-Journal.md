@@ -204,8 +204,36 @@ Added: Can now specify the AP cost to move a unit one tile on the Unit script
 
 ***
 ***
+### 4-11-2018 
+3
+
+Bug fixes
+
+***
+***
+### 4-15-2018 
+1.5
+
+Fixing movement syncing on client side
+
+***
+***
+### 4-16-2018 
+2
+
+Bug fixes before playtesting
+
+***
+***
+### 4-18-2018 
+3.5
+
+Tooltips, icons and playtesting
+
+***
+***
 ### Total Time Spent 
-65 hours
+74 hours
 
 
 ***
