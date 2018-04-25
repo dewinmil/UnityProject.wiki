@@ -10,7 +10,7 @@ Players will interact with the game by either clicking on the UI elements create
 
 Winning a game of Battle Chess is simple: eliminate the enemy leader. After the enemy leader has fallen, the winner will be greeted by a ‘You Win!’ screen before starting a new game. Therefore, it is in the player’s best interest to protect their own leader with other units, as well as using their units to also attack the enemy leader. Understanding how all the game units function is key to understanding the game. 
 
-![Battle Chess](https://imgur.com/rNNTaNg) 
+![Battle Chess](https://i.imgur.com/rNNTaNg.png)
 _Image of what a game of Battle Chess looks like_
 
 
