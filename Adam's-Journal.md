@@ -117,5 +117,10 @@ Brightness slider and play testing.
 
 Tooltips and prefabs for warrior and spearman. Also some playtesting.
 ***
+### 4/24/2018
+3 hours.
+
+Worked on final report.
 ***
-## Running Total: 60 hours.
+***
+## Running Total: 63 hours.
