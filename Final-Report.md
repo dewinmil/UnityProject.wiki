@@ -9,8 +9,9 @@ The idea behind Battle Chess was to create a game that had the strategy of chess
 Players will interact with the game by either clicking on the UI elements created for this game, or using keyboard shortcuts setup intuitively for each ability. 
 
 Winning a game of Battle Chess is simple: eliminate the enemy leader. After the enemy leader has fallen, the winner will be greeted by a ‘You Win!’ screen before starting a new game. Therefore, it is in the player’s best interest to protect their own leader with other units, as well as using their units to also attack the enemy leader. Understanding how all the game units function is key to understanding the game. 
- 
-Image of what a game of Battle Chess looks like
+
+![Battle Chess](https://imgur.com/rNNTaNg) 
+_Image of what a game of Battle Chess looks like_
 
 
 ## Battle Chess
@@ -29,7 +30,7 @@ The game was intended to play at a similar pace to that of a chess game, so we h
 
 ### The Board
 We chose to do hex tiles as opposed to the classic square tile that typically used in turn based strategy games. Hex tiles offer two extra entry points on each tile, meaning new strategies could be used. Hex tiles are also much more difficult to implement compared to square tiles. This is because of how hex tiles are arranged. 
-
+![Hex Board](https://imgur.com/nr0wCIf)
 The above image shows how we chose to arrange our hex tiles. Essentially, the board is a double array of tiles where every other row is shifted half a tile horizontally. Programatically, this works great, because the array can be structured just like an array for a board of square tiles where the first element is the X coordinate and the second element is the Y coordinate. However the issues came with the actual displaying of the board. Because of the horizontal shift and the two extra entry points on each tile we had to account for more things when implementing features like unit pathing and move highlighting.
 
 
@@ -45,7 +46,7 @@ To perform the pathing of the units we implemented a famous pathing algorithm kn
 
 Getting this to work with hex tiles was tricky, as it depended on whether the node was on an even or an odd row to determine what hex tiles it would be neighboring. As shown in the image below, having the node on an even row has different neighbors compared to the odd column. 
 
-
+![Hex Board 2](https://imgur.com/lnPNmBA)
 
 
 
@@ -53,7 +54,7 @@ Getting this to work with hex tiles was tricky, as it depended on whether the no
 ### Tile Highlighting
 When moving a unit, it’s useful to be able to visually see what tiles the unit can move to. Each unit has a certain number of max moves they can move a turn, as well as an AP cost to move per tile. For example, the warrior can move four tiles per turn at a cost of two AP per tile moved. Initially, clicking on the move ability would highlight the board assuming they could move up to four tiles that turn (as long as they have the AP to do so). The result would look like what is shown below. 
 
-
+![Tile Highlight](https://imgur.com/u0X4Byh)
 
 
 The radius of the highlight will change if the unit moves or uses up AP during the same turn.  This was where the main challenge of getting this to work came in, making the highlighting dynamic. Doing this on square tiles would be trivial, however because of the horizontal shift every other row of a hex tile board there are many scenarios that need to be accounted for. Such scenarios are; whether the unit has an odd or even number of moves remaining that turn and whether the unit is standing on an odd or even row. Many different algorithms were tried but only one worked efficiently and worked with all numbers of movement. Essentially, we build each quadrant around the unit separately, and check if the tile could actually be reached and occupied. Doing so was the simplest way to implement, as we could build a function for each quadrant and keep the logic separate from one another. This let the code be more readable and much easier to track bugs down. 
